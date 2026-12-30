@@ -1,6 +1,8 @@
 # 1688 Homepage — Pure Static Front-end Course Project
 
-> **Repository:** <https://gitee.com/zhou-junpu/porject>  
+> **Gitee repository:** <https://gitee.com/zhou-junpu/porject>  
+> **GitHub repository:** <https://github.com/zhp1233/project>  
+> **Live demo (GitHub Pages):** <https://zhp1233.github.io/project/>  
 > **Stack:** HTML5 · CSS3 · Flexbox · CSS Grid · Positioning · Box Model · Responsive Design · **Zero JavaScript**
 >
 > 中文详细说明请阅读 [README.md](README.md)。
@@ -8,6 +10,12 @@
 ![Desktop preview](preview-desktop.png)
 
 <p align="center"><img src="preview-mobile.png" width="280" alt="Mobile preview"></p>
+
+## Live Demo & Repositories
+
+- **GitHub Pages:** <https://zhp1233.github.io/project/>
+- **GitHub:** <https://github.com/zhp1233/project>
+- **Gitee:** <https://gitee.com/zhou-junpu/porject>
 
 ## Overview
 
@@ -102,6 +110,8 @@ porject/
 
 ```bash
 git clone https://gitee.com/zhou-junpu/porject.git
+# or clone from GitHub
+git clone https://github.com/zhp1233/project.git
 # Option A: open index.html directly in a modern browser
 # Option B: static server
 cd porject

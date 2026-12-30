@@ -1,6 +1,8 @@
 # 1688 首页纯净静态复刻 · Web 前端期末项目
 
-> **仓库地址**：<https://gitee.com/zhou-junpu/porject>  
+> **Gitee 仓库**：<https://gitee.com/zhou-junpu/porject>  
+> **GitHub 仓库**：<https://github.com/zhp1233/project>  
+> **在线预览（GitHub Pages）**：<https://zhp1233.github.io/project/>  
 > **项目类型**：门户首页静态复刻 / 前端页面重构  
 > **技术关键词**：HTML5、CSS3、Flex 弹性布局、Grid 网格布局、定位布局、盒子模型、字体与配色、响应式布局、零 JavaScript
 
@@ -9,6 +11,12 @@
 <p align="center">
   <img src="preview-mobile.png" width="300" alt="手机端响应式预览">
 </p>
+
+## 在线访问
+
+- **GitHub Pages 部署地址**：<https://zhp1233.github.io/project/>
+- **GitHub 仓库**：<https://github.com/zhp1233/project>
+- **Gitee 仓库**：<https://gitee.com/zhou-junpu/porject>
 
 ## 一、项目简介
 
@@ -312,6 +320,8 @@ porject/
 
 ```bash
 git clone https://gitee.com/zhou-junpu/porject.git
+# 或从 GitHub 克隆
+git clone https://github.com/zhp1233/project.git
 ```
 
 ### 方式二：静态服务器
@@ -360,8 +370,9 @@ python -m http.server 8080
 
 ## 八、版权与提交说明
 
-- **仓库**：<https://gitee.com/zhou-junpu/porject>
-- **分支**：`master`
+- **Gitee 仓库**：<https://gitee.com/zhou-junpu/porject>（`master` 分支）
+- **GitHub 仓库**：<https://github.com/zhp1233/project>（`main` 分支）
+- **GitHub Pages 在线地址**：<https://zhp1233.github.io/project/>
 - **入口文件**：`index.html`
 - **说明文档**：`README.md`（中文）、`README.en.md`（英文摘要）
 - 本项目为非官方课程学习作品，与阿里巴巴集团 / 1688 官方无关。1688、Alibaba Group 品牌标识、商品图片、文案及字体等素材来自公开页面的渲染快照，仅用于学习与页面重构练习，不作商业再发布或冒充官方服务。
